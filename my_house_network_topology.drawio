@@ -4,8 +4,17 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="YiJhUqf5tfHh8XYANumF-1" connectable="0" parent="1" style="group;fontSize=16;fontStyle=0" value="" vertex="1">
+        <mxCell id="YiJhUqf5tfHh8XYANumF-34" connectable="0" parent="1" style="group;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="" vertex="1">
           <mxGeometry height="710" width="1030" x="69" y="59" as="geometry" />
+        </mxCell>
+        <mxCell id="YiJhUqf5tfHh8XYANumF-33" parent="YiJhUqf5tfHh8XYANumF-34" style="verticalLabelPosition=middle;verticalAlign=middle;html=1;shape=mxgraph.basic.patternFillRect;fillStyle=hor;step=5;fillStrokeWidth=0.2;fillStrokeColor=#dddddd;fillColor=#66FF66;fontSize=18;fontStyle=1;labelPosition=left;align=right;labelPerimeter=1;" value="tv bench" vertex="1">
+          <mxGeometry height="350" width="360" x="641" y="311" as="geometry" />
+        </mxCell>
+        <mxCell id="YiJhUqf5tfHh8XYANumF-1" connectable="0" parent="YiJhUqf5tfHh8XYANumF-34" style="group;fontSize=16;fontStyle=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
+          <mxGeometry height="710" width="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="YiJhUqf5tfHh8XYANumF-32" parent="YiJhUqf5tfHh8XYANumF-1" style="verticalLabelPosition=middle;verticalAlign=middle;html=1;shape=mxgraph.basic.patternFillRect;fillStyle=hor;step=5;fillStrokeWidth=0.2;fillStrokeColor=#dddddd;fillColor=#66FF66;fontSize=18;fontStyle=1;labelPosition=right;align=left;labelPerimeter=1;" value="weak-current box" vertex="1">
+          <mxGeometry height="306" width="312.32" x="57.68" y="174" as="geometry" />
         </mxCell>
         <mxCell id="Oa-ui7nUfsBEIkRoesPj-6" parent="YiJhUqf5tfHh8XYANumF-1" style="shape=mxgraph.networks2.icon;aspect=fixed;network2IconShadow=1;network2bgFillColor=none;labelPosition=center;verticalLabelPosition=bottom;align=center;verticalAlign=top;network2Icon=mxgraph.networks2.cloud;network2IconYOffset=-0.08;network2IconW=1.0004;network2IconH=0.7222;labelPerimeter=1;fontSize=16;whiteSpace=wrap;labelBackgroundColor=none;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;fontStyle=0" value="ISP" vertex="1">
           <mxGeometry height="79.70678602058321" width="110.41078473413378" x="30" y="0.0015686274509842946" as="geometry" />
@@ -22,7 +31,7 @@
         <mxCell id="Oa-ui7nUfsBEIkRoesPj-11" parent="YiJhUqf5tfHh8XYANumF-1" style="fillColorStyles=neutralFill;neutralFill=#9DA6A8;shape=mxgraph.networks2.icon;aspect=fixed;network2IconShadow=1;network2bgFillColor=none;labelPosition=center;verticalLabelPosition=bottom;align=center;verticalAlign=top;network2Icon=mxgraph.networks2.hub;network2IconXOffset=0.0001;network2IconYOffset=0.0129;network2IconW=1;network2IconH=0.2938;labelPerimeter=1;fontSize=16;whiteSpace=wrap;labelBackgroundColor=none;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;fontStyle=0" value="tplink-SG2008U" vertex="1">
           <mxGeometry height="58.76" width="200" x="730.9990909090909" y="354.99928104575173" as="geometry" />
         </mxCell>
-        <mxCell id="Oa-ui7nUfsBEIkRoesPj-24" parent="YiJhUqf5tfHh8XYANumF-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;labelPosition=center;verticalLabelPosition=middle;labelBackgroundColor=none;fontStyle=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span&gt;tplink-SG2008U&lt;/span&gt;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;vlan 8ports switch：&lt;/span&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;vlan1: 1,8; Tag: 8port&lt;/div&gt;&lt;div&gt;vlan2: 2~8; Tag: 8port&lt;/div&gt;" vertex="1">
+        <mxCell id="Oa-ui7nUfsBEIkRoesPj-24" parent="YiJhUqf5tfHh8XYANumF-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=18;fontColor=#1B1F24;labelPosition=center;verticalLabelPosition=middle;labelBackgroundColor=none;fontStyle=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span&gt;tplink-SG2008U&lt;/span&gt;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;vlan 8ports switch：&lt;/span&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;vlan1: 1,8; Tag: 8port&lt;/div&gt;&lt;div&gt;vlan2: 2~8; Tag: 8port&lt;/div&gt;" vertex="1">
           <mxGeometry height="116.01307189542486" width="327.72727272727275" x="702.2754545454545" y="1.0041830065359534" as="geometry" />
         </mxCell>
         <mxCell id="Oa-ui7nUfsBEIkRoesPj-83" parent="YiJhUqf5tfHh8XYANumF-1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#66FF66;strokeWidth=1;fontSize=16;fontColor=#1B1F24;fillColor=#EEF4FF;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;fontStyle=0;" value="书房" vertex="1">
