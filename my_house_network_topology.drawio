@@ -110,6 +110,9 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="YiJhUqf5tfHh8XYANumF-25" parent="YiJhUqf5tfHh8XYANumF-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=20;" value="MY HOUSE NETWORK TOPOLOGY" vertex="1">
+          <mxGeometry height="30" width="371" x="236" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
