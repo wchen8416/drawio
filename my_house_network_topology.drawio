@@ -4,7 +4,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="YiJhUqf5tfHh8XYANumF-34" connectable="0" parent="1" style="group;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
+        <mxCell id="YiJhUqf5tfHh8XYANumF-34" connectable="0" parent="1" style="group;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="" vertex="1">
           <mxGeometry height="710" width="1030" x="70" y="59" as="geometry" />
         </mxCell>
         <mxCell id="YiJhUqf5tfHh8XYANumF-33" parent="YiJhUqf5tfHh8XYANumF-34" style="verticalLabelPosition=middle;verticalAlign=middle;html=1;shape=mxgraph.basic.patternFillRect;fillStyle=hatch;step=5;fillStrokeWidth=0.2;fillStrokeColor=#dddddd;fillColor=#66FF66;fontSize=18;fontStyle=1;labelPosition=left;align=right;labelPerimeter=1;" value="tv bench" vertex="1">
@@ -44,7 +44,7 @@
           <mxGeometry height="60" width="80" x="240" y="590" as="geometry" />
         </mxCell>
         <mxCell id="Oa-ui7nUfsBEIkRoesPj-86" parent="YiJhUqf5tfHh8XYANumF-1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#66FF66;strokeWidth=1;fontSize=16;fontColor=#1B1F24;fillColor=#EEF4FF;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;fontStyle=0;" value="my bedroom" vertex="1">
-          <mxGeometry height="60" width="80" x="340" y="590" as="geometry" />
+          <mxGeometry height="60" width="80" x="320" y="590" as="geometry" />
         </mxCell>
         <mxCell id="YiJhUqf5tfHh8XYANumF-19" edge="1" parent="YiJhUqf5tfHh8XYANumF-1" source="Oa-ui7nUfsBEIkRoesPj-102" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.997;exitY=0.97;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;" target="Oa-ui7nUfsBEIkRoesPj-11">
           <mxGeometry relative="1" as="geometry" />
