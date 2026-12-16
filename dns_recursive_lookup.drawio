@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="ENcoNJye8VmXJLcX1yfE">
-    <mxGraphModel dx="1399" dy="810" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="1686" dy="976" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -118,8 +118,8 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="z6CDMMSdEf0xo4Ub6ajP-39" parent="1" style="shape=wedgeCallout;whiteSpace=wrap;html=1;tipX=1.417;tipY=-0.25;" value="我想知道wchen.qd.je的ipv4地址，给我" vertex="1">
-          <mxGeometry height="80" width="120" x="320" y="500" as="geometry" />
+        <mxCell id="z6CDMMSdEf0xo4Ub6ajP-39" parent="1" style="shape=wedgeCallout;whiteSpace=wrap;html=1;tipX=0.667;tipY=-0.9;" value="我想知道wchen.qd.je的ipv4地址，给我" vertex="1">
+          <mxGeometry height="50" width="120" x="410" y="540" as="geometry" />
         </mxCell>
         <mxCell id="z6CDMMSdEf0xo4Ub6ajP-40" parent="1" style="verticalLabelPosition=bottom;sketch=0;aspect=fixed;html=1;verticalAlign=top;strokeColor=none;align=center;outlineConnect=0;shape=mxgraph.citrix.cache_server;labelPerimeter=1;points=[[1,0.5,0,0,0]];" value="cache server" vertex="1">
           <mxGeometry height="80.5" width="58.62" x="410" y="372.81" as="geometry" />
