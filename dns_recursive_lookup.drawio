@@ -113,7 +113,7 @@
         <mxCell id="z6CDMMSdEf0xo4Ub6ajP-27" edge="1" parent="1" source="z6CDMMSdEf0xo4Ub6ajP-5" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.99;exitY=0.995;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.503;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="z6CDMMSdEf0xo4Ub6ajP-4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="z6CDMMSdEf0xo4Ub6ajP-37" connectable="0" parent="z6CDMMSdEf0xo4Ub6ajP-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelPadding;labelPadding=0 4;fontSize=13;textShadow=0;labelBackgroundColor=#FF8000;" value="10" vertex="1">
+        <mxCell id="z6CDMMSdEf0xo4Ub6ajP-37" connectable="0" parent="z6CDMMSdEf0xo4Ub6ajP-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelPadding;labelPadding=0 4;fontSize=13;textShadow=0;labelBackgroundColor=#FF8000;" value="12" vertex="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
@@ -135,10 +135,22 @@
         <mxCell id="z6CDMMSdEf0xo4Ub6ajP-50" edge="1" parent="1" source="z6CDMMSdEf0xo4Ub6ajP-5" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.504;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="z6CDMMSdEf0xo4Ub6ajP-40">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="z6CDMMSdEf0xo4Ub6ajP-51" connectable="0" parent="z6CDMMSdEf0xo4Ub6ajP-50" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelPadding;labelPadding=0 4;fontSize=13;labelBackgroundColor=#FF8000;" value="12" vertex="1">
+        <mxCell id="z6CDMMSdEf0xo4Ub6ajP-51" connectable="0" parent="z6CDMMSdEf0xo4Ub6ajP-50" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelPadding;labelPadding=0 4;fontSize=13;labelBackgroundColor=#FF8000;" value="13" vertex="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="z6CDMMSdEf0xo4Ub6ajP-54" parent="1" style="shape=wedgeCallout;whiteSpace=wrap;html=1;tipX=-0.85;tipY=0.1;" value="wchen.qd.je的ipv4地址是8.211.182.123" vertex="1">
+          <mxGeometry height="50" width="120" x="861.99" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="z6CDMMSdEf0xo4Ub6ajP-56" parent="1" style="shape=wedgeCallout;whiteSpace=wrap;html=1;tipX=-0.85;tipY=0.1;" value="wchen.qd.je的ipv4地址是8.211.182.123" vertex="1">
+          <mxGeometry height="50" width="120" x="660" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="z6CDMMSdEf0xo4Ub6ajP-57" parent="1" style="shape=wedgeCallout;whiteSpace=wrap;html=1;tipX=0.833;tipY=0.1;" value="TLD.je的NS地址是？" vertex="1">
+          <mxGeometry height="40" width="120" x="200" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="z6CDMMSdEf0xo4Ub6ajP-58" parent="1" style="shape=wedgeCallout;whiteSpace=wrap;html=1;tipX=1.417;tipY=-1.57;" value="SLD qd.je的NS地址是？" vertex="1">
+          <mxGeometry height="40" width="120" x="260" y="332.81" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
