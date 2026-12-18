@@ -14,6 +14,7 @@ flowchart LR
     R --> D[串操作类]
     R --> E[控制转移类]
     R --> F[处理器控制类]
+
     A --> G[一般数据传输类]
     G --> PUSH/POP/MOV/CBW/CWD/XCHG/XLAT
     A --> H[输入输出类]
@@ -22,4 +23,9 @@ flowchart LR
     I --> LEA/LDS/LES
     A --> J[标志传送类]
     J --> LAHF/SAHF/PUSHF/POPF
+
+    B --> K[加]
+    K --> ADD/ADC/INC
+    B --> L[减]
+    L --> SUB/SBB/DEC/NEG/CMP
 
