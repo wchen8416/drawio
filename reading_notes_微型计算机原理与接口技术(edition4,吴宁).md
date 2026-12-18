@@ -15,9 +15,8 @@ flowchart TD
     R --> E[控制转移类]
     R --> F[处理器控制类]
     A --> G[一般数据传输类]
-    G --> PUSH
-    G --> POP
-    G --> MOV
-    A --> 输入输出类[输入输出类]
-    A --> 地址传送类[地址传送类]
-    A --> 标志传送类[标志传送类]
+    G --> PUSH/POP/MOV/CBW/CWD/XCHG/XLAT
+    A --> H[输入输出类]
+    H --> IN/OUT
+    A --> I[标志传送类]
+    I --> LEA/LDS/LES
