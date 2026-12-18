@@ -6,7 +6,7 @@
 ---
 title: 8086/8088指令系统, 按照功能分类
 ---
-flowchart TD
+flowchart LR
     R((92种基本指令<br/>按照功能分类))
     R --> A[数据传送类]
     R --> B[算术运算类]
@@ -18,5 +18,8 @@ flowchart TD
     G --> PUSH/POP/MOV/CBW/CWD/XCHG/XLAT
     A --> H[输入输出类]
     H --> IN/OUT
-    A --> I[标志传送类]
+    A --> I[地址传送类]
     I --> LEA/LDS/LES
+    A --> J[标志传送类]
+    J --> LAHF/SAHF/PUSHF/POPF
+
