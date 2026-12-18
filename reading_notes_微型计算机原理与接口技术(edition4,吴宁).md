@@ -2,7 +2,7 @@
 
 ## Chapter 3（8086/8088指令系统）
 
-```mermaind
+```mermaid
 ---
 title: 指令系统按照功能分类
 config:
