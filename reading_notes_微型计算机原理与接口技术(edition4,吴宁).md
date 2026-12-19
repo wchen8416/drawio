@@ -28,4 +28,13 @@ flowchart LR
     K --> ADD/ADC/INC
     B --> L[减]
     L --> SUB/SBB/DEC/NEG/CMP
+    B --> M[乘]
+    M --> MUL/IMUL
+    B --> N[除]
+    N --> DIV/IDIV
+
+    C --> AND/OR/NOT/XOR/TEST/SHL/SHR/SAR/ROL/ROR/RCL/RCR
+    D --> MOVS/CMPS/SCAS/LODS/STOS
+    E --> JMP/CALL/RET/LOOP/LOOPE/LOOPNE/INT/INTO/IRET
+    %%F --> 
 
